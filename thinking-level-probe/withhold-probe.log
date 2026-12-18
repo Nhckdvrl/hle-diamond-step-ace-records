@@ -1,0 +1,6 @@
+{"case": "entry without thinking_levels, --thinking max"}
+{"model": "step-5", "reasoning_effort": null, "max_tokens": null, "max_completion_tokens": 300, "stream": true, "temperature": null, "top_p": null, "n_tools": 0, "n_messages": 1, "path": "/v1/chat/completions"}
+{"model": "step-5", "reasoning_effort": null, "max_tokens": null, "max_completion_tokens": 128000, "stream": true, "temperature": null, "top_p": null, "n_tools": 0, "n_messages": 2, "path": "/v1/chat/completions"}
+{"case": "entry with thinking_levels, --thinking max"}
+{"model": "step-5", "reasoning_effort": "none", "max_tokens": null, "max_completion_tokens": 300, "stream": true, "temperature": null, "top_p": null, "n_tools": 0, "n_messages": 1, "path": "/v1/chat/completions"}
+{"model": "step-5", "reasoning_effort": "max", "max_tokens": null, "max_completion_tokens": 128000, "stream": true, "temperature": null, "top_p": null, "n_tools": 0, "n_messages": 2, "path": "/v1/chat/completions"}
