@@ -1,0 +1,90 @@
+{
+ "sample": 16,
+ "case": "HLE-67279eea8416b7e045c83b93",
+ "start": "2026-12-17T21:48:26Z",
+ "version_before": 19,
+ "cells": [
+  {
+   "trial": "HLE-67279eea8416b7e045c83b93__VY9K3kJ",
+   "task": "HLE-67279eea8416b7e045c83b93",
+   "class": "scored",
+   "reward": 1.0,
+   "regraded": false,
+   "exception": null,
+   "run_status": "completed",
+   "timed_out": false,
+   "max_turns_reached": false,
+   "requests": 58,
+   "wall_seconds": 798.906,
+   "n_input_tokens": 1547838,
+   "n_cache_tokens": 1472768,
+   "n_output_tokens": 20941,
+   "cost_usd": 0.278888,
+   "agent_started": "2026-12-17T21:44:03.431175Z",
+   "agent_finished": "2026-12-17T21:57:40.843088Z",
+   "grading_method": "exact_string",
+   "judge_usage": null,
+   "job": "ace-s16-gen-67279eea-r1",
+   "label": "gen",
+   "run": 1,
+   "state_version": 19,
+   "state_tar_sha256": "68da3516aa79b9ab1f29060f333de75f118ecb184026fae93df16de73c2ff6f2",
+   "trial_dir": "<work>/jobs/ace-s16-gen-67279eea-r1/HLE-67279eea8416b7e045c83b93__VY9K3kJ",
+   "controller_seconds": 873.7
+  },
+  {
+   "trial": "HLE-67279eea8416b7e045c83b93__ELbXiBE",
+   "task": "HLE-67279eea8416b7e045c83b93",
+   "class": "timeout_incorrect",
+   "reward": 0.0,
+   "regraded": false,
+   "exception": null,
+   "run_status": "timeout",
+   "timed_out": true,
+   "max_turns_reached": false,
+   "requests": 49,
+   "wall_seconds": 903.166,
+   "n_input_tokens": 1842623,
+   "n_cache_tokens": 1729280,
+   "n_output_tokens": 17810,
+   "cost_usd": 0.334358,
+   "agent_started": "2026-12-17T21:58:56.274073Z",
+   "agent_finished": "2026-12-17T22:14:20.410387Z",
+   "grading_method": "missing_answer",
+   "judge_usage": null,
+   "job": "ace-s16-obs-67279eea-r2",
+   "label": "obs",
+   "run": 2,
+   "state_version": 21,
+   "state_tar_sha256": "022f13e6cb766d456da030dd1d57236b23c8b5a58e4992215832069db98a8b58",
+   "trial_dir": "<work>/jobs/ace-s16-obs-67279eea-r2/HLE-67279eea8416b7e045c83b93__ELbXiBE",
+   "controller_seconds": 981.2,
+   "training_note": "timed out at the 900 s cap"
+  }
+ ],
+ "generate": {
+  "reward": 1.0,
+  "version": 19
+ },
+ "tags": [
+  {
+   "id": "r-0006",
+   "tag": "helpful"
+  },
+  {
+   "id": "r-0007",
+   "tag": "helpful"
+  }
+ ],
+ "version_after_tags": 20,
+ "added": [
+  "r-0017"
+ ],
+ "dropped": [],
+ "version_after_curation": 21,
+ "observe": {
+  "reward": 0.0,
+  "version": 21
+ },
+ "end": "2026-12-17T22:14:52Z"
+}

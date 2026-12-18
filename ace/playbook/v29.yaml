@@ -1,0 +1,146 @@
+entries:
+- id: r-0001
+  section: encoded_location_clues
+  content: When a clue refers to an unlabeled location on a map, consider that it may encode coordinates rather than a literal place name, and use contextual hints to determine the decoding system.
+  helpful: 0
+  harmful: 0
+- id: r-0002
+  section: norm_form_representability
+  content: For finite representability questions involving an algebraic norm form, derive an exact prime-factorization criterion and count integers by testing prime valuations instead of searching directly for witnesses.
+  helpful: 0
+  harmful: 0
+- id: r-0003
+  section: distinct_region_counting
+  content: When counting distinct regions intersected by a curve, do not equate event totals with region counts; account for possible re-entry and analyze the frequency and compatibility of exceptional configurations separately.
+  helpful: 0
+  harmful: 0
+- id: r-0004
+  section: mesh_self_intersection_topology
+  content: When extracting self-intersection curves from triangle meshes, use exact rational arithmetic to classify triangle intersections, exclude only ordinary shared-edge adjacency while retaining genuine shared-vertex intersection segments, merge segments by exact geometric endpoints, and count graph components that contain boundary vertices rather than intersection events.
+  helpful: 0
+  harmful: 0
+- id: r-0005
+  section: equilibrium_welfare_integration
+  content: When computing total welfare from supply and demand, choose the surplus integral whose inverse function is defined over the required integration domain, and reformulate singular endpoints to avoid cancellation or invalid evaluations.
+  helpful: 0
+  harmful: 0
+- id: r-0006
+  section: perfect_information_game_proof
+  content: For a minimal forced-win question in a perfect-information game, treat an engine principal variation only as a candidate and prove the distance with exact AND/OR verification over every legal defensive reply and every shorter horizon.
+  helpful: 3
+  harmful: 0
+- id: r-0007
+  section: time_capped_search_workflow
+  content: In time-capped exact searches, use iterative deepening with transposition tables and strong move ordering, set explicit deadline checkpoints, and write the required result artifact immediately once a result is proven.
+  helpful: 1
+  harmful: 0
+- id: r-0008
+  section: cutoff_dependent_correction_validation
+  content: For cutoff-dependent physical corrections, derive the expression from the stated model rather than recalled formulas, explicitly resolve the short-distance cutoff convention and assumptions, and verify dimensions, sign, cancellation when control lengths coincide, and the expected limiting trend.
+  helpful: 0
+  harmful: 0
+- id: r-0009
+  section: weighted_hypersurface_link_signatures
+  content: For weighted hypersurface links, verify the polynomial has the claimed weighted homogeneity before applying link formulas; derive the Milnor number and Euler characteristic from the weights and degree, compute the signature from Steenbrink spectral counts using the Jacobian Hilbert series, validate the orientation and sign convention against a known example, and reduce the coboundary formula modulo 48.
+  helpful: 0
+  harmful: 0
+- id: r-0010
+  section: timed_math_multiple_choice_fallback
+  content: In time-capped mathematical multiple-choice work, record a baseline construction or option and write the best-supported answer artifact before an internal fallback deadline; speculative optimization must never delay committing that answer.
+  helpful: 0
+  harmful: 0
+- id: r-0011
+  section: terminal_state_move_generation
+  content: For sliding-piece attack generation, add each square along the ray before stopping at its first occupant so the occupied target square counts as attacked; use anomalous terminal-state counts as a trigger to audit move generation before trusting search results.
+  helpful: 0
+  harmful: 0
+- id: r-0012
+  section: composite_minimality_verification
+  content: For minimality claims about composite structures, pair an explicit existence witness with exhaustive elimination of every smaller candidate and independently validate the recursive checker’s base cases.
+  helpful: 0
+  harmful: 0
+- id: r-0013
+  section: go_forced_kill_fixed_point
+  content: For Go forced-kill questions, model the complete legal-move state graph, including passes, captures, suicide, seki resources, and externally connected wall groups; derive the attacker-forced-capture states as a least fixed point and verify every candidate first move against every legal defense.
+  helpful: 0
+  harmful: 0
+- id: r-0014
+  section: large_argument_trigonometric_precision
+  content: For trigonometric functions of very large arguments, use generous guard precision and confirm stability across multiple precision levels before extracting the requested digits.
+  helpful: 0
+  harmful: 0
+- id: r-0015
+  section: artifact_write_validation_recovery
+  content: When an artifact-writing tool rejects a sentinel because an argument has the wrong type, inspect the received arguments, correct the type or switch to an alternate write path instead of repeating the malformed call, and verify the artifact after writing.
+  helpful: 1
+  harmful: 0
+- id: r-0016
+  section: independence_bound_assumptions
+  content: Before applying standard bounds on mutually independent events, verify whether nontriviality and distinctness are actually required; empty and whole-sample-space events are independent with all events, and indexed families may repeat them.
+  helpful: 0
+  harmful: 0
+- id: r-0017
+  section: engine_mate_distance_corroboration
+  content: When exact minimal-win verification is unavailable, treat engine mate distances as provisional and corroborate them with an independent engine and a fixed-depth search at the next shorter horizon, since scores can vary with horizon, transposition state, and search history.
+  helpful: 0
+  harmful: 0
+- id: r-0018
+  section: artifact_write_preflight
+  content: Before artifact writes, verify that content arguments have the required types and that destination parent directories exist, creating missing directories before shell redirection.
+  helpful: 1
+  harmful: 0
+- id: r-0019
+  section: auxiliary_artifact_failure_isolation
+  content: When an auxiliary bookkeeping artifact fails to write, recover it through an alternate write path without replacing or delaying the already verified primary deliverable.
+  helpful: 0
+  harmful: 0
+- id: r-0020
+  section: scaled_inner_product_orthogonal_norm
+  content: For a scaled-inner-product representation, divide the prescribed functional values by the scale before solving the interpolation equations, then compute the representer’s squared norm in an orthogonal system by summing squared expansion coefficients divided by the squared norms of the corresponding basis vectors.
+  helpful: 0
+  harmful: 0
+- id: r-0021
+  section: grand_canonical_chemical_potential_bounds
+  content: Derive chemical-potential constraints from convergence of the grand-canonical partition function or occupation-factor sum, then check energy-zero, rest-energy, and unit conventions before mapping the result to answer choices.
+  helpful: 0
+  harmful: 0
+- id: r-0022
+  section: symbolic_function_composition
+  content: Represent transformed unknown functions with undefined Function objects or explicit compositions of ansatzes, and verify the composed expression symbolically and numerically because substituting an argument variable into an ordinary scalar symbol is a no-op.
+  helpful: 0
+  harmful: 0
+- id: r-0023
+  section: failed_ansatz_loop_control
+  content: When exact elimination proves an ansatz inconsistent or the same failed computation recurs, stop that line of work and change the ansatz, model, or representation instead of rerunning it.
+  helpful: 0
+  harmful: 0
+- id: r-0024
+  section: coupled_transformed_argument_unknowns
+  content: For functional equations involving a field and its value at a reciprocal argument, solve for both values as coupled unknowns and impose both the original and reciprocally transformed equations.
+  helpful: 0
+  harmful: 0
+- id: r-0025
+  section: reciprocal_derivative_singularities
+  content: When a reciprocal derivative tends to zero, locate blow-ups of the derivative; for meromorphic scalar fields, reduce first and examine poles of the original field after cancellation rather than zeros of its derivative, excluding removable or invalid points.
+  helpful: 0
+  harmful: 0
+- id: r-0026
+  section: singular_coordinate_averaging
+  content: When averaging coordinates selected by a singular condition, first reduce the defining expression and discard removable or invalid candidates, then average distinct remaining coordinates using root sums or Vieta rather than raw multiplicities.
+  helpful: 0
+  harmful: 0
+- id: r-0027
+  section: poetry_multifunction_close_reading
+  content: For poetry questions requesting multiple reasons or effects, analyze both semantic meaning and sound devices such as repetition and sibilance, and require independent support from the quoted language for every component of an answer choice rather than relying on broad thematic associations.
+  helpful: 0
+  harmful: 0
+- id: r-0028
+  section: esoteric_language_interpreter_validation
+  content: For unfamiliar or esoteric programming languages, validate a specification-faithful reference interpreter on a known test program, explicitly checking decoding, operand order, and self-modifying behavior before using it on the supplied input; compare exact output bytes and the final artifact rather than relying on console rendering.
+  helpful: 0
+  harmful: 0
+- id: r-0029
+  section: obfuscated_javascript_deobfuscation
+  content: For JavaScriptFuck-style code, simplify constant subexpressions with a compatible JavaScript engine, reconstruct the readable payload before execution, and validate its semantics in a specification-faithful runtime while accounting for missing built-ins and engine-specific string representations.
+  helpful: 0
+  harmful: 0

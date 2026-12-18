@@ -1,0 +1,11 @@
+entries:
+- id: r-0001
+  section: encoded_location_clues
+  content: When a clue refers to an unlabeled location on a map, consider that it may encode coordinates rather than a literal place name, and use contextual hints to determine the decoding system.
+  helpful: 0
+  harmful: 0
+- id: r-0002
+  section: norm_form_representability
+  content: For finite representability questions involving an algebraic norm form, derive an exact prime-factorization criterion and count integers by testing prime valuations instead of searching directly for witnesses.
+  helpful: 0
+  harmful: 0

@@ -1,0 +1,22 @@
+{
+ "reasoning": "No existing entry covers checking degenerate events and repetition assumptions before applying standard independence bounds.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "independence_bound_assumptions",
+   "content": "Before applying standard bounds on mutually independent events, verify whether nontriviality and distinctness are actually required; empty and whole-sample-space events are independent with all events, and indexed families may repeat them."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 1024,
+  "prompt_tokens": 1785,
+  "completion_tokens": 480,
+  "total_tokens": 2265,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 397
+  }
+ }
+}

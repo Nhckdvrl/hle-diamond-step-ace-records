@@ -1,0 +1,22 @@
+{
+ "reasoning": "The reflection provides a reusable weighted-hypersurface signature workflow that is not covered by the existing playbook entries, including input validation and sign-convention checks.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "weighted_hypersurface_link_signatures",
+   "content": "For weighted hypersurface links, verify the polynomial has the claimed weighted homogeneity before applying link formulas; derive the Milnor number and Euler characteristic from the weights and degree, compute the signature from Steenbrink spectral counts using the Jacobian Hilbert series, validate the orientation and sign convention against a known example, and reduce the coboundary formula modulo 48."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 512,
+  "prompt_tokens": 1201,
+  "completion_tokens": 452,
+  "total_tokens": 1653,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 318
+  }
+ }
+}

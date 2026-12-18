@@ -1,0 +1,22 @@
+{
+ "reasoning": "The playbook lacks guidance on deriving cutoff-dependent physics corrections and checking their cutoff conventions, sign, and limiting behavior. The reflection supports one reusable rule that does not overlap existing entries.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "cutoff_dependent_correction_validation",
+   "content": "For cutoff-dependent physical corrections, derive the expression from the stated model rather than recalled formulas, explicitly resolve the short-distance cutoff convention and assumptions, and verify dimensions, sign, cancellation when control lengths coincide, and the expected limiting trend."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 512,
+  "prompt_tokens": 1177,
+  "completion_tokens": 528,
+  "total_tokens": 1705,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 416
+  }
+ }
+}

@@ -1,0 +1,22 @@
+diff --git a/agents/penguin_agent/run.sh b/agents/penguin_agent/run.sh
+index fe280d3..6b2835f 100644
+--- a/agents/penguin_agent/run.sh
++++ b/agents/penguin_agent/run.sh
+@@ -67,7 +67,7 @@ cd "$PB_PREFIX" || exit 3
+ PORT=0 HOST=127.0.0.1 "$PENGUIN" server >"$OUT/penguin/server.log" 2>&1 &
+ SERVER_PID=$!
+ SERVER_READY=false
+-for _ in $(seq 1 60); do
++for _ in $(seq 1 120); do
+   if [ -n "${PB_HARBOR_DEADLINE:-}" ] && [ -e "$DEADLINE" ]; then break; fi
+   if "$PENGUIN" server status --root "$PENGUIN_HOME" 2>/dev/null | grep -q '"running":true'; then
+     SERVER_READY=true
+@@ -79,7 +79,7 @@ done
+ if [ "$SERVER_READY" = true ]; then
+   # The listener answers "running" before seedAdmin() has inserted the Project row; the CLI's
+   # own retry window is shorter than that can take, so wait for the Project itself.
+-  if ! "$NODE" "$HELPER" wait-project "$PENGUIN_HOME" "$PB_PROJECT" 30 \
++  if ! "$NODE" "$HELPER" wait-project "$PENGUIN_HOME" "$PB_PROJECT" 120 \
+     >"$OUT/penguin/wait-project.json" 2>&1; then
+     SERVER_READY=false
+   fi

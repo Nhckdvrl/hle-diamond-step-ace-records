@@ -1,0 +1,21 @@
+{
+ "reasoning": "The reflection reveals an uncovered reasoning pattern: use stipulated ideal conditions to eliminate incompatible mechanisms, then investigate downstream coupling and timing effects rather than defaulting to the most prominent named component.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "stipulated_condition_downstream_analysis",
+   "content": "When a problem stipulates an ideal condition, eliminate mechanisms that require violating that condition, and examine coupled downstream consequences such as altered transit times, pulse widths, or filtering instead of defaulting to the most prominently named component."
+  }
+ ],
+ "_usage": {
+  "prompt_tokens": 2914,
+  "completion_tokens": 498,
+  "total_tokens": 3412,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 389
+  }
+ }
+}

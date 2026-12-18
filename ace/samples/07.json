@@ -1,0 +1,99 @@
+{
+ "sample": 7,
+ "case": "HLE-67090fa5356700b5af622ae8",
+ "start": "2026-12-17T20:27:55Z",
+ "version_before": 7,
+ "cells": [
+  {
+   "trial": "HLE-67090fa5356700b5af622ae8__Bdtjvn3",
+   "task": "HLE-67090fa5356700b5af622ae8",
+   "class": "scored",
+   "reward": 0.0,
+   "regraded": false,
+   "exception": null,
+   "run_status": "completed",
+   "timed_out": false,
+   "max_turns_reached": false,
+   "requests": 41,
+   "wall_seconds": 285.677,
+   "n_input_tokens": 1768729,
+   "n_cache_tokens": 1665792,
+   "n_output_tokens": 25802,
+   "cost_usd": 0.339182,
+   "agent_started": "2026-12-17T20:02:18.065224Z",
+   "agent_finished": "2026-12-17T20:07:22.006036Z",
+   "grading_method": "llm_equivalence",
+   "judge_usage": {
+    "completion_tokens": 7491,
+    "prompt_tokens": 499,
+    "total_tokens": 7990,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7363
+    }
+   },
+   "job": "ace-s07-gen-67090fa5-r1",
+   "label": "gen",
+   "run": 1,
+   "adopted": true,
+   "trial_dir": "<work>/jobs/ace-s07-gen-67090fa5-r1/HLE-67090fa5356700b5af622ae8__Bdtjvn3",
+   "state_version": 7
+  },
+  {
+   "trial": "HLE-67090fa5356700b5af622ae8__JM4TTYW",
+   "task": "HLE-67090fa5356700b5af622ae8",
+   "class": "scored",
+   "reward": 0.0,
+   "regraded": false,
+   "exception": null,
+   "run_status": "completed",
+   "timed_out": false,
+   "max_turns_reached": false,
+   "requests": 40,
+   "wall_seconds": 399.478,
+   "n_input_tokens": 1895454,
+   "n_cache_tokens": 1799168,
+   "n_output_tokens": 28870,
+   "cost_usd": 0.354152,
+   "agent_started": "2026-12-17T20:29:22.077958Z",
+   "agent_finished": "2026-12-17T20:36:23.382113Z",
+   "grading_method": "llm_equivalence",
+   "judge_usage": {
+    "completion_tokens": 1785,
+    "prompt_tokens": 523,
+    "total_tokens": 2308,
+    "prompt_tokens_details": {
+     "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1672
+    }
+   },
+   "job": "ace-s07-obs-67090fa5-r1",
+   "label": "obs",
+   "run": 1,
+   "state_version": 8,
+   "state_tar_sha256": "af0e7efb3dea728d2c26f32b134b1bf8bf62e0892c13aafa79641c0c505b265e",
+   "trial_dir": "<work>/jobs/ace-s07-obs-67090fa5-r1/HLE-67090fa5356700b5af622ae8__JM4TTYW",
+   "controller_seconds": 495.5
+  }
+ ],
+ "generate": {
+  "reward": 0.0,
+  "version": 7
+ },
+ "tags": [],
+ "version_after_tags": 7,
+ "added": [
+  "r-0008"
+ ],
+ "dropped": [],
+ "version_after_curation": 8,
+ "observe": {
+  "reward": 0.0,
+  "version": 8
+ },
+ "end": "2026-12-17T20:37:14Z"
+}

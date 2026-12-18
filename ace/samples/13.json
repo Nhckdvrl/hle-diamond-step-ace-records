@@ -1,0 +1,80 @@
+{
+ "sample": 13,
+ "case": "HLE-672458e95f170d6ed834f340",
+ "start": "2026-12-17T21:37:41Z",
+ "version_before": 15,
+ "cells": [
+  {
+   "trial": "HLE-672458e95f170d6ed834f340__mkhswMX",
+   "task": "HLE-672458e95f170d6ed834f340",
+   "class": "scored",
+   "reward": 1.0,
+   "regraded": false,
+   "exception": null,
+   "run_status": "completed",
+   "timed_out": false,
+   "max_turns_reached": false,
+   "requests": 8,
+   "wall_seconds": 21.592,
+   "n_input_tokens": 80716,
+   "n_cache_tokens": 66816,
+   "n_output_tokens": 1475,
+   "cost_usd": 0.024564,
+   "agent_started": "2026-12-17T21:20:14.871567Z",
+   "agent_finished": "2026-12-17T21:20:56.009322Z",
+   "grading_method": "exact_string",
+   "judge_usage": null,
+   "job": "ace-s13-gen-672458e9-r1",
+   "label": "gen",
+   "run": 1,
+   "state_version": 15,
+   "state_tar_sha256": "41d075d8fc2b62dc54eaad92d4fafecaef7889f4d10ca1ab741a0bb962f98c3d",
+   "trial_dir": "<work>/jobs/ace-s13-gen-672458e9-r1/HLE-672458e95f170d6ed834f340__mkhswMX",
+   "controller_seconds": 97.6
+  },
+  {
+   "trial": "HLE-672458e95f170d6ed834f340__aEtmFJ9",
+   "task": "HLE-672458e95f170d6ed834f340",
+   "class": "scored",
+   "reward": 1.0,
+   "regraded": false,
+   "exception": null,
+   "run_status": "completed",
+   "timed_out": false,
+   "max_turns_reached": false,
+   "requests": 9,
+   "wall_seconds": 20.639,
+   "n_input_tokens": 89081,
+   "n_cache_tokens": 75776,
+   "n_output_tokens": 1005,
+   "cost_usd": 0.023596,
+   "agent_started": "2026-12-17T21:38:17.783555Z",
+   "agent_finished": "2026-12-17T21:38:58.482329Z",
+   "grading_method": "exact_string",
+   "judge_usage": null,
+   "job": "ace-s13-obs-672458e9-r2",
+   "label": "obs",
+   "run": 2,
+   "state_version": 16,
+   "state_tar_sha256": "c6b4baaf4eeb3ea0f8bbdfbd85ccb8c811ebdbe869600e4ab9ab88e39a9dd7a7",
+   "trial_dir": "<work>/jobs/ace-s13-obs-672458e9-r2/HLE-672458e95f170d6ed834f340__aEtmFJ9",
+   "controller_seconds": 98.0
+  }
+ ],
+ "generate": {
+  "reward": 1.0,
+  "version": 15
+ },
+ "tags": [],
+ "version_after_tags": 15,
+ "added": [
+  "r-0014"
+ ],
+ "dropped": [],
+ "version_after_curation": 16,
+ "observe": {
+  "reward": 1.0,
+  "version": 16
+ },
+ "end": "2026-12-17T21:39:30Z"
+}

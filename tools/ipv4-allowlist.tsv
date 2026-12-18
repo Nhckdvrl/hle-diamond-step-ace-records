@@ -1,0 +1,36 @@
+# IPv4-looking strings allowed in the public records, each checked in context (2026-12-18).
+# value<TAB>reason. Anything not listed here fails verify_public.py.
+0.0.0.0	unspecified address inside fetched web pages and URLs
+127.0.0.1	loopback address (localhost) in fetched pages and tool output
+10.233.0.0	subnet of the pre-created Docker bridge network penguin-bench, documented in the PR and tools
+09.00.10.08	video format code in a media downloader's format list (leading zero, not an address)
+09.00.11.08	video format code in a media downloader's format list
+09.00.20.08	video format code in a media downloader's format list
+09.00.21.08	video format code in a media downloader's format list
+09.00.30.08	video format code in a media downloader's format list
+09.00.31.08	video format code in a media downloader's format list
+09.00.40.08	video format code in a media downloader's format list
+09.00.50.08	video format code in a media downloader's format list
+1.1.1.1	part of a Perseus treebank file name (...perseus-grc1.1.1.1-1.4.1.tb.xml)
+1.2.5.1	Debian package version in apt output
+20.10.9.3	Debian package version in apt output (node-undici ...+~cs20.10.9.3-1)
+158.0.0.0	browser version in a User-Agent string (Chrome/158.0.0.0)
+3.4.8.18	Cactvs software version in PubChem JSON
+5.4.99.5	enzyme EC number (chorismate mutase, EC 5.4.99.5)
+1.43.6.42	SVG path coordinates in a fetched page
+1.6.76.76	SVG path coordinates in a fetched page
+2.05.65.26	SVG path coordinates in a fetched page
+1.3.1.5	section number in a thesis table of contents
+1.3.1.6	section number in a thesis table of contents
+1.3.2.1	section number in a thesis table of contents
+1.4.1.1	section number in a thesis table of contents
+1.4.1.2	section number in a thesis table of contents
+2.3.1.1	section number in a thesis table of contents
+2.3.1.2	section number in a thesis table of contents
+2.3.1.3	section number in a thesis table of contents
+2.4.2.1	section number in a thesis table of contents
+2.4.2.2	section number in a thesis table of contents
+3.2.2.2	section number in a thesis table of contents
+3.2.2.3	section number in a thesis table of contents
+3.2.2.4	section number in a thesis table of contents
+202.201.7.4	public web server of a university institutional repository, in a cited paper URL (third-party website the Agent saw)

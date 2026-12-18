@@ -1,0 +1,22 @@
+{
+ "reasoning": "The existing entry covers exhaustive verification of minimal forced wins but not the attack-generation defect that invalidated terminal-state detection. The reflection supports one reusable rule about including occupied target squares in sliding-piece attacks and using anomalous terminal counts to trigger a move-generation audit.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "terminal_state_move_generation",
+   "content": "For sliding-piece attack generation, add each square along the ray before stopping at its first occupant so the occupied target square counts as attacked; use anomalous terminal-state counts as a trigger to audit move generation before trusting search results."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 512,
+  "prompt_tokens": 1429,
+  "completion_tokens": 631,
+  "total_tokens": 2060,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 511
+  }
+ }
+}

@@ -1,0 +1,6 @@
+entries:
+- id: r-0001
+  section: encoded_location_clues
+  content: When a clue refers to an unlabeled location on a map, consider that it may encode coordinates rather than a literal place name, and use contextual hints to determine the decoding system.
+  helpful: 0
+  harmful: 0

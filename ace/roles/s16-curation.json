@@ -1,0 +1,22 @@
+{
+ "reasoning": "The reflection adds a reusable fallback for unstable engine mate distances when exhaustive verification is too slow; existing entries cover exact AND/OR verification and time-capped workflow but not independent corroboration of horizon-dependent engine scores.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "engine_mate_distance_corroboration",
+   "content": "When exact minimal-win verification is unavailable, treat engine mate distances as provisional and corroborate them with an independent engine and a fixed-depth search at the next shorter horizon, since scores can vary with horizon, transposition state, and search history."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 512,
+  "prompt_tokens": 1853,
+  "completion_tokens": 553,
+  "total_tokens": 2406,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 433
+  }
+ }
+}

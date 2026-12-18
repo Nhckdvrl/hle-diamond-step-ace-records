@@ -1,0 +1,26 @@
+{
+ "reasoning": "The playbook lacks guidance on exact game-tree proof and time-capped search execution; the reflection provides reusable rules for both.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "perfect_information_game_proof",
+   "content": "For a minimal forced-win question in a perfect-information game, treat an engine principal variation only as a candidate and prove the distance with exact AND/OR verification over every legal defensive reply and every shorter horizon."
+  },
+  {
+   "type": "ADD",
+   "section": "time_capped_search_workflow",
+   "content": "In time-capped exact searches, use iterative deepening with transposition tables and strong move ordering, set explicit deadline checkpoints, and write the required result artifact immediately once a result is proven."
+  }
+ ],
+ "_usage": {
+  "prompt_tokens": 1014,
+  "completion_tokens": 1040,
+  "total_tokens": 2054,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 891
+  }
+ }
+}

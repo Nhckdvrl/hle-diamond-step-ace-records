@@ -1,0 +1,21 @@
+{
+ "reasoning": "The reflection provides a reusable strategy for algebraic norm-form representability that the playbook does not already cover.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "norm_form_representability",
+   "content": "For finite representability questions involving an algebraic norm form, derive an exact prime-factorization criterion and count integers by testing prime valuations instead of searching directly for witnesses."
+  }
+ ],
+ "_usage": {
+  "prompt_tokens": 566,
+  "completion_tokens": 365,
+  "total_tokens": 931,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 286
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "sample": 6,
+ "case": "HLE-66fc550fd90ebe461bfd0c94",
+ "version_before": 6,
+ "cells": [
+  {
+   "trial": "HLE-66fc550fd90ebe461bfd0c94__nJcvKmV",
+   "task": "HLE-66fc550fd90ebe461bfd0c94",
+   "class": "timeout_incorrect",
+   "reward": 0.0,
+   "regraded": false,
+   "exception": null,
+   "run_status": "timeout",
+   "timed_out": true,
+   "max_turns_reached": false,
+   "requests": 78,
+   "wall_seconds": 912.559,
+   "n_input_tokens": 2357358,
+   "n_cache_tokens": 2262272,
+   "n_output_tokens": 24371,
+   "cost_usd": 0.387115,
+   "agent_started": "2026-12-17T19:39:29.519924Z",
+   "agent_finished": "2026-12-17T19:57:31.155040Z",
+   "grading_method": "missing_answer",
+   "judge_usage": null,
+   "training_note": "timed out at the 900 s cap",
+   "job": "ace-s06-gen-66fc550f-r1",
+   "label": "gen",
+   "run": 1,
+   "adopted": true,
+   "trial_dir": "<work>/jobs/ace-s06-gen-66fc550f-r1/HLE-66fc550fd90ebe461bfd0c94__nJcvKmV"
+  },
+  {
+   "trial": "HLE-66fc550fd90ebe461bfd0c94__mJoyr3f",
+   "task": "HLE-66fc550fd90ebe461bfd0c94",
+   "class": "timeout_incorrect",
+   "reward": 0.0,
+   "regraded": false,
+   "exception": "NonZeroAgentExitCodeError",
+   "run_status": "aborted",
+   "timed_out": false,
+   "max_turns_reached": true,
+   "requests": 101,
+   "wall_seconds": 808.719,
+   "n_input_tokens": 6843380,
+   "n_cache_tokens": 6738944,
+   "n_output_tokens": 70923,
+   "cost_usd": 0.969823,
+   "agent_started": "2026-12-17T20:02:13.958908Z",
+   "agent_finished": "2026-12-17T20:16:48.844778Z",
+   "grading_method": "missing_answer",
+   "judge_usage": null,
+   "training_note": "stopped at the 100-turn cap",
+   "job": "ace-s06-obs-66fc550f-r1",
+   "label": "obs",
+   "run": 1,
+   "state_version": 7
+  },
+  {
+   "job": "ace-s06-gen-66fc550f-r2",
+   "label": "gen",
+   "discarded": "retry under the first rule, stopped when timeouts became incorrect executions"
+  },
+  {
+   "job": "ace-s06-obs-66fc550f-r2",
+   "label": "obs",
+   "discarded": "retry under the first rule, stopped when turn-cap stops became incorrect executions"
+  }
+ ],
+ "generate": {
+  "reward": 0.0,
+  "version": 6,
+  "note": "timed out at the 900 s cap"
+ },
+ "tags": [],
+ "version_after_tags": 6,
+ "added": [
+  "r-0006",
+  "r-0007"
+ ],
+ "dropped": [],
+ "version_after_curation": 7,
+ "observe": {
+  "reward": 0.0,
+  "version": 7,
+  "note": "stopped at the 100-turn cap"
+ },
+ "closed_by": "close_sample6.py"
+}

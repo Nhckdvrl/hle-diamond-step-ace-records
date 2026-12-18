@@ -1,0 +1,27 @@
+{
+ "reasoning": "The playbook already covers correcting wrong-typed arguments, avoiding repeated malformed calls, switching write paths, and verifying artifacts. It does not explicitly cover preflight validation of argument types and destination directories, nor isolating auxiliary bookkeeping failures from the primary deliverable.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "artifact_write_preflight",
+   "content": "Before artifact writes, verify that content arguments have the required types and that destination parent directories exist, creating missing directories before shell redirection."
+  },
+  {
+   "type": "ADD",
+   "section": "auxiliary_artifact_failure_isolation",
+   "content": "When an auxiliary bookkeeping artifact fails to write, recover it through an alternate write path without replacing or delaying the already verified primary deliverable."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 1280,
+  "prompt_tokens": 1886,
+  "completion_tokens": 3728,
+  "total_tokens": 5614,
+  "prompt_tokens_details": {
+   "cached_tokens": 1280
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3578
+  }
+ }
+}

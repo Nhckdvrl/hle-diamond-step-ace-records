@@ -1,0 +1,22 @@
+{
+ "reasoning": "The reflection provides a reusable minimality-validation rule not covered by the existing entries: an existence witness must be paired with exhaustive elimination of smaller candidates and independent validation of the checker’s base cases.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "composite_minimality_verification",
+   "content": "For minimality claims about composite structures, pair an explicit existence witness with exhaustive elimination of every smaller candidate and independently validate the recursive checker’s base cases."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 768,
+  "prompt_tokens": 1363,
+  "completion_tokens": 638,
+  "total_tokens": 2001,
+  "prompt_tokens_details": {
+   "cached_tokens": 768
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 539
+  }
+ }
+}

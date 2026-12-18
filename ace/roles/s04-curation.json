@@ -1,0 +1,21 @@
+{
+ "reasoning": "The reflection adds mesh-specific intersection handling not covered by the playbook: exact arithmetic, correct treatment of shared-edge and shared-vertex contacts, endpoint-based segment merging, and graph components with boundary.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "mesh_self_intersection_topology",
+   "content": "When extracting self-intersection curves from triangle meshes, use exact rational arithmetic to classify triangle intersections, exclude only ordinary shared-edge adjacency while retaining genuine shared-vertex intersection segments, merge segments by exact geometric endpoints, and count graph components that contain boundary vertices rather than intersection events."
+  }
+ ],
+ "_usage": {
+  "prompt_tokens": 5726,
+  "completion_tokens": 559,
+  "total_tokens": 6285,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 435
+  }
+ }
+}

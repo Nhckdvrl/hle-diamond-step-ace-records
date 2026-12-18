@@ -1,0 +1,22 @@
+{
+ "reasoning": "The reflection provides a reusable large-argument numerical-precision safeguard not covered by the existing playbook entries.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "large_argument_trigonometric_precision",
+   "content": "For trigonometric functions of very large arguments, use generous guard precision and confirm stability across multiple precision levels before extracting the requested digits."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 1024,
+  "prompt_tokens": 1450,
+  "completion_tokens": 635,
+  "total_tokens": 2085,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 561
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "reasoning": "The reflection adds a reusable recovery procedure for artifact-writing tool validation failures that no existing entry covers.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "artifact_write_validation_recovery",
+   "content": "When an artifact-writing tool rejects a sentinel because an argument has the wrong type, inspect the received arguments, correct the type or switch to an alternate write path instead of repeating the malformed call, and verify the artifact after writing."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 1024,
+  "prompt_tokens": 1577,
+  "completion_tokens": 658,
+  "total_tokens": 2235,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 565
+  }
+ }
+}

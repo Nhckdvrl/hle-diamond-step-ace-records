@@ -1,0 +1,22 @@
+{
+ "reasoning": "The reflection identifies a reusable poetry-analysis strategy absent from the playbook: evaluate semantic and phonetic effects and require independent textual support for every component of a multi-part answer.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "poetry_multifunction_close_reading",
+   "content": "For poetry questions requesting multiple reasons or effects, analyze both semantic meaning and sound devices such as repetition and sibilance, and require independent support from the quoted language for every component of an answer choice rather than relying on broad thematic associations."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 1536,
+  "prompt_tokens": 2708,
+  "completion_tokens": 432,
+  "total_tokens": 3140,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 323
+  }
+ }
+}

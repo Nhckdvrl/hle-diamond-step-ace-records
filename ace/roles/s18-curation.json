@@ -1,0 +1,22 @@
+{
+ "reasoning": "The playbook lacks a rule for computing representer norms when the functional includes a scalar multiplier and the orthogonal system is not normalized.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "scaled_inner_product_orthogonal_norm",
+   "content": "For a scaled-inner-product representation, divide the prescribed functional values by the scale before solving the interpolation equations, then compute the representer’s squared norm in an orthogonal system by summing squared expansion coefficients divided by the squared norms of the corresponding basis vectors."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 1280,
+  "prompt_tokens": 2282,
+  "completion_tokens": 564,
+  "total_tokens": 2846,
+  "prompt_tokens_details": {
+   "cached_tokens": 1280
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 456
+  }
+ }
+}

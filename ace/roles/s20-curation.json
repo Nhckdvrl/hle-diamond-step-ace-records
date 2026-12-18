@@ -1,0 +1,42 @@
+{
+ "reasoning": "The reflection adds reusable rules absent from the playbook on explicit symbolic composition, stopping inconsistent or repeatedly failed ansatz work, coupled reciprocal-argument unknowns, reciprocal-derivative singularity analysis, and averaging distinct admissible coordinates after cancellation.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "symbolic_function_composition",
+   "content": "Represent transformed unknown functions with undefined Function objects or explicit compositions of ansatzes, and verify the composed expression symbolically and numerically because substituting an argument variable into an ordinary scalar symbol is a no-op."
+  },
+  {
+   "type": "ADD",
+   "section": "failed_ansatz_loop_control",
+   "content": "When exact elimination proves an ansatz inconsistent or the same failed computation recurs, stop that line of work and change the ansatz, model, or representation instead of rerunning it."
+  },
+  {
+   "type": "ADD",
+   "section": "coupled_transformed_argument_unknowns",
+   "content": "For functional equations involving a field and its value at a reciprocal argument, solve for both values as coupled unknowns and impose both the original and reciprocally transformed equations."
+  },
+  {
+   "type": "ADD",
+   "section": "reciprocal_derivative_singularities",
+   "content": "When a reciprocal derivative tends to zero, locate blow-ups of the derivative; for meromorphic scalar fields, reduce first and examine poles of the original field after cancellation rather than zeros of its derivative, excluding removable or invalid points."
+  },
+  {
+   "type": "ADD",
+   "section": "singular_coordinate_averaging",
+   "content": "When averaging coordinates selected by a singular condition, first reduce the defining expression and discard removable or invalid candidates, then average distinct remaining coordinates using root sums or Vieta rather than raw multiplicities."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 1536,
+  "prompt_tokens": 2570,
+  "completion_tokens": 3137,
+  "total_tokens": 5707,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2739
+  }
+ }
+}

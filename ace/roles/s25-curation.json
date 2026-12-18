@@ -1,0 +1,22 @@
+{
+ "reasoning": "The playbook does not yet cover exhaustive classification of finite deterministic state trajectories, including separating transients from recurrent states using first-repeat detection.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "finite_deterministic_cycle_classification",
+   "content": "For a finite deterministic process, enumerate the full valid starting domain, implement all transition boundary conventions exactly, stop each path at its first repeated state, and classify only the cyclic portion as recurrent while excluding transient values."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 1536,
+  "prompt_tokens": 2924,
+  "completion_tokens": 340,
+  "total_tokens": 3264,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 241
+  }
+ }
+}

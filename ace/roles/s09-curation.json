@@ -1,0 +1,22 @@
+{
+ "reasoning": "Existing entries cover deadline checkpoints and writing artifacts after proof, but not committing a best-supported fallback before optimality is established in timed mathematical multiple-choice work.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "timed_math_multiple_choice_fallback",
+   "content": "In time-capped mathematical multiple-choice work, record a baseline construction or option and write the best-supported answer artifact before an internal fallback deadline; speculative optimization must never delay committing that answer."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 768,
+  "prompt_tokens": 1440,
+  "completion_tokens": 500,
+  "total_tokens": 1940,
+  "prompt_tokens_details": {
+   "cached_tokens": 768
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 399
+  }
+ }
+}

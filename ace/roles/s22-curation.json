@@ -1,0 +1,22 @@
+{
+ "reasoning": "The playbook lacks a rule for validating interpreters for unfamiliar or esoteric languages, including known-test validation and exact-byte artifact verification.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "esoteric_language_interpreter_validation",
+   "content": "For unfamiliar or esoteric programming languages, validate a specification-faithful reference interpreter on a known test program, explicitly checking decoding, operand order, and self-modifying behavior before using it on the supplied input; compare exact output bytes and the final artifact rather than relying on console rendering."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 2048,
+  "prompt_tokens": 2732,
+  "completion_tokens": 515,
+  "total_tokens": 3247,
+  "prompt_tokens_details": {
+   "cached_tokens": 2048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 402
+  }
+ }
+}

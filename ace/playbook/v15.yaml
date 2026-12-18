@@ -1,0 +1,66 @@
+entries:
+- id: r-0001
+  section: encoded_location_clues
+  content: When a clue refers to an unlabeled location on a map, consider that it may encode coordinates rather than a literal place name, and use contextual hints to determine the decoding system.
+  helpful: 0
+  harmful: 0
+- id: r-0002
+  section: norm_form_representability
+  content: For finite representability questions involving an algebraic norm form, derive an exact prime-factorization criterion and count integers by testing prime valuations instead of searching directly for witnesses.
+  helpful: 0
+  harmful: 0
+- id: r-0003
+  section: distinct_region_counting
+  content: When counting distinct regions intersected by a curve, do not equate event totals with region counts; account for possible re-entry and analyze the frequency and compatibility of exceptional configurations separately.
+  helpful: 0
+  harmful: 0
+- id: r-0004
+  section: mesh_self_intersection_topology
+  content: When extracting self-intersection curves from triangle meshes, use exact rational arithmetic to classify triangle intersections, exclude only ordinary shared-edge adjacency while retaining genuine shared-vertex intersection segments, merge segments by exact geometric endpoints, and count graph components that contain boundary vertices rather than intersection events.
+  helpful: 0
+  harmful: 0
+- id: r-0005
+  section: equilibrium_welfare_integration
+  content: When computing total welfare from supply and demand, choose the surplus integral whose inverse function is defined over the required integration domain, and reformulate singular endpoints to avoid cancellation or invalid evaluations.
+  helpful: 0
+  harmful: 0
+- id: r-0006
+  section: perfect_information_game_proof
+  content: For a minimal forced-win question in a perfect-information game, treat an engine principal variation only as a candidate and prove the distance with exact AND/OR verification over every legal defensive reply and every shorter horizon.
+  helpful: 2
+  harmful: 0
+- id: r-0007
+  section: time_capped_search_workflow
+  content: In time-capped exact searches, use iterative deepening with transposition tables and strong move ordering, set explicit deadline checkpoints, and write the required result artifact immediately once a result is proven.
+  helpful: 0
+  harmful: 0
+- id: r-0008
+  section: cutoff_dependent_correction_validation
+  content: For cutoff-dependent physical corrections, derive the expression from the stated model rather than recalled formulas, explicitly resolve the short-distance cutoff convention and assumptions, and verify dimensions, sign, cancellation when control lengths coincide, and the expected limiting trend.
+  helpful: 0
+  harmful: 0
+- id: r-0009
+  section: weighted_hypersurface_link_signatures
+  content: For weighted hypersurface links, verify the polynomial has the claimed weighted homogeneity before applying link formulas; derive the Milnor number and Euler characteristic from the weights and degree, compute the signature from Steenbrink spectral counts using the Jacobian Hilbert series, validate the orientation and sign convention against a known example, and reduce the coboundary formula modulo 48.
+  helpful: 0
+  harmful: 0
+- id: r-0010
+  section: timed_math_multiple_choice_fallback
+  content: In time-capped mathematical multiple-choice work, record a baseline construction or option and write the best-supported answer artifact before an internal fallback deadline; speculative optimization must never delay committing that answer.
+  helpful: 0
+  harmful: 0
+- id: r-0011
+  section: terminal_state_move_generation
+  content: For sliding-piece attack generation, add each square along the ray before stopping at its first occupant so the occupied target square counts as attacked; use anomalous terminal-state counts as a trigger to audit move generation before trusting search results.
+  helpful: 0
+  harmful: 0
+- id: r-0012
+  section: composite_minimality_verification
+  content: For minimality claims about composite structures, pair an explicit existence witness with exhaustive elimination of every smaller candidate and independently validate the recursive checker’s base cases.
+  helpful: 0
+  harmful: 0
+- id: r-0013
+  section: go_forced_kill_fixed_point
+  content: For Go forced-kill questions, model the complete legal-move state graph, including passes, captures, suicide, seki resources, and externally connected wall groups; derive the attacker-forced-capture states as a least fixed point and verify every candidate first move against every legal defense.
+  helpful: 0
+  harmful: 0

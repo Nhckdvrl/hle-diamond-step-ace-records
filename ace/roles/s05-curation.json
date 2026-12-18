@@ -1,0 +1,22 @@
+{
+ "reasoning": "The playbook has no entry on computing market-equilibrium welfare when an inverse supply function is not defined over the full quantity interval, nor on stabilizing numerical integration at singular endpoints. The reflection provides reusable guidance on choosing a valid surplus-integral domain and reformulating endpoints to avoid cancellation or invalid evaluations.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "equilibrium_welfare_integration",
+   "content": "When computing total welfare from supply and demand, choose the surplus integral whose inverse function is defined over the required integration domain, and reformulate singular endpoints to avoid cancellation or invalid evaluations."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 256,
+  "prompt_tokens": 844,
+  "completion_tokens": 441,
+  "total_tokens": 1285,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 318
+  }
+ }
+}

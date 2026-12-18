@@ -1,0 +1,22 @@
+{
+ "reasoning": "The reflection provides a reusable statistical-mechanics workflow not covered by the playbook: derive physical bounds from grand-canonical convergence and check energy conventions before matching answer choices.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "grand_canonical_chemical_potential_bounds",
+   "content": "Derive chemical-potential constraints from convergence of the grand-canonical partition function or occupation-factor sum, then check energy-zero, rest-energy, and unit conventions before mapping the result to answer choices."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 1536,
+  "prompt_tokens": 2264,
+  "completion_tokens": 666,
+  "total_tokens": 2930,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 560
+  }
+ }
+}

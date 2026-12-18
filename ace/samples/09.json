@@ -1,0 +1,82 @@
+{
+ "sample": 9,
+ "case": "HLE-671901f58b9cbfc7b2fd9723",
+ "start": "2026-12-17T20:44:10Z",
+ "version_before": 9,
+ "cells": [
+  {
+   "trial": "HLE-671901f58b9cbfc7b2fd9723__ccE234w",
+   "task": "HLE-671901f58b9cbfc7b2fd9723",
+   "class": "timeout_incorrect",
+   "reward": 0.0,
+   "regraded": false,
+   "exception": null,
+   "run_status": "timeout",
+   "timed_out": true,
+   "max_turns_reached": false,
+   "requests": 33,
+   "wall_seconds": 902.903,
+   "n_input_tokens": 2496563,
+   "n_cache_tokens": 2367744,
+   "n_output_tokens": 70525,
+   "cost_usd": 0.556011,
+   "agent_started": "2026-12-17T20:37:57.793273Z",
+   "agent_finished": "2026-12-17T20:53:19.014273Z",
+   "grading_method": "missing_answer",
+   "judge_usage": null,
+   "job": "ace-s09-gen-671901f5-r1",
+   "label": "gen",
+   "run": 1,
+   "state_version": 9,
+   "state_tar_sha256": "8c2e6e4e148a81da32563922fe79d72a1d8053ce2f1694f398f292a0368056c9",
+   "trial_dir": "<work>/jobs/ace-s09-gen-671901f5-r1/HLE-671901f58b9cbfc7b2fd9723__ccE234w",
+   "controller_seconds": 975.6,
+   "training_note": "timed out at the 900 s cap"
+  },
+  {
+   "trial": "HLE-671901f58b9cbfc7b2fd9723__Ldse2CJ",
+   "task": "HLE-671901f58b9cbfc7b2fd9723",
+   "class": "timeout_incorrect",
+   "reward": 0.0,
+   "regraded": false,
+   "exception": null,
+   "run_status": "timeout",
+   "timed_out": true,
+   "max_turns_reached": false,
+   "requests": 20,
+   "wall_seconds": 902.925,
+   "n_input_tokens": 1435317,
+   "n_cache_tokens": 1334016,
+   "n_output_tokens": 68284,
+   "cost_usd": 0.419069,
+   "agent_started": "2026-12-17T20:54:27.287309Z",
+   "agent_finished": "2026-12-17T21:09:48.881862Z",
+   "grading_method": "missing_answer",
+   "judge_usage": null,
+   "job": "ace-s09-obs-671901f5-r2",
+   "label": "obs",
+   "run": 2,
+   "state_version": 10,
+   "state_tar_sha256": "c1246003d70cba546a954b762e333efe5fbf48dafcb9f4f44ae5b5948b4fd9ba",
+   "trial_dir": "<work>/jobs/ace-s09-obs-671901f5-r2/HLE-671901f58b9cbfc7b2fd9723__Ldse2CJ",
+   "controller_seconds": 977.5,
+   "training_note": "timed out at the 900 s cap"
+  }
+ ],
+ "generate": {
+  "reward": 0.0,
+  "version": 9
+ },
+ "tags": [],
+ "version_after_tags": 9,
+ "added": [
+  "r-0010"
+ ],
+ "dropped": [],
+ "version_after_curation": 10,
+ "observe": {
+  "reward": 0.0,
+  "version": 10
+ },
+ "end": "2026-12-17T21:10:20Z"
+}

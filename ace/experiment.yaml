@@ -1,0 +1,230 @@
+method: ACE
+paper: 'Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models'
+arxiv_url: https://arxiv.org/abs/2510.04618
+github_url: https://github.com/ace-agent/ace
+source_revision: 82709de050e1db6e6ef2f07bcb0393560b94992a
+toolkit: '@penguinharness/ace-rsi-toolkit@0.2.19-rc.2'
+settings:
+  num_epochs: 1
+  max_num_rounds: 3
+  curator_frequency: 1
+  playbook_token_budget: 80000
+  use_bulletpoint_analyzer: false
+  correct: score = 100
+test_agent_id: default_agent (fresh copy of the stock 0.2.23 State, created for this experiment)
+benchmark_id: hle-diamond-reasoning-50-train
+test_benchmark_id: hle-diamond-reasoning-50-test (measured only after the freeze, outside this controller)
+runs: 1
+runtime:
+  provider: stepfun
+  model_id: step-5
+  thinking_level: max
+roles_model:
+  provider: stepfun (Step Plan)
+  model_id: step-5
+  reasoning_effort: max
+created: '2026-12-17T18:51:33Z'
+h1:
+  version: 1
+  snapshot_sha256: 98d60c939923dc8ec0783ff36687ceddbe1d5f95a6c3b3713f92ee0340db5bcb
+  sha256:
+    AGENTS.md: 8db4ac50a7b343607be1595cd7e625006a783c4bfd37d47516ccd6a15eb0df32
+    hooks/goal/hooks.json: 79f6e7a9ad75bb45a15ad1e1ab1e42731251d7633c69a7b4815daf0d154d8b80
+    hooks/goal/icon.svg: 42c8d7fc279d1ef6c2766a490f97f3a436827d33629a15250852920f48c2848d
+    hooks/goal/lib.mjs: 2e5bb8911949e0e61bed13bb1f76814f954d76e93cf05f1eead8a242303f030a
+    hooks/goal/start.mjs: c9bd24aef0f4a4bfac9c1e6a46cb6e9dcc55957545af1663112c1d8d3aa1d228
+    hooks/goal/stop.mjs: b408debb6ab66716c19e1cc3233a7794bab360964603d2bb944b831a3eca1c15
+    hooks/plan/discuss.mjs: 3014e87449f8fc8451a9504debeace181997bb9062e7c1ec25033373e747550d
+    hooks/plan/hooks.json: 612478c98721abb184c810ea7bc79f83da82fb583683512d8a932d599ae4b4a9
+    hooks/plan/icon.svg: 44ae1fda682720ca16d380b801fdd9d8d0025c715c5fe253e0d23e7b317c7f7e
+    memory/user/MEMORY.md: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    skills/a2ui/SKILL.md: edc36fd33f74b9b89f4444ffe209a5f4f46ff3aab19f3bc87ac4bf124060217c
+    skills/a2ui/icon.svg: 7faa4cad67c0eb28a194bc96bde3c85da31bea1d923444eb02049c98ace9ebad
+    skills/a2ui/references/components.md: 9808d56f7443239d9a9771f864dfa2bdf25ce2a065bb7aa1534fdc067548dfb4
+    skills/a2ui/scripts/check.mjs: 35e207422bd83ff500206934a950495c275fb5d88bb30b9c3b3e9c0dfbb62cf3
+    skills/a2ui/scripts/sysinfo.mjs: 61b20cf1fdfef1f2f16499df9818e332b51d7238b1c035ba66a4609071a8b533
+    skills/a2ui/scripts/weather.mjs: 7e87f24530e44a61e34f28f93e03b72d388838a8f896469dfebc2a7d4c8f9ffd
+    skills/ace-playbook/SKILL.md: 3f2c8da826f4ee251cd33cf11a23c9c94836fc3da76059a8acc948031062a4c1
+    skills/ace-playbook/rules.yaml: 26d1c40ebd685d7627e65fdb4e05faf57c791bb4e7499e17ea12e2b560f40286
+    skills/agent-evaluation/SKILL.md: 570bd6ef45f23aa239221ce8b53db143ca95c2985d5674e9b7f9fa38ced6c8d7
+    skills/agent-evaluation/icon.svg: 6e0cf94c8e416075ba5f28b7e45510f07488ef0c47988d8cfa696190b686aff9
+    skills/agent-evaluation/reference/harbor.md: ae9665a5d4e916572a0138e8572e30fd30ca09c0fffa8459969e24bfffbbe412
+    skills/agent-initialization/SKILL.md: 43299895b73ae12b1c42d6845c6868a47f22091d2a8be4e10f98442b0f5cb516
+    skills/agent-initialization/icon.svg: 63dc5d9eca55102b217a85295b10c862cd86f883afc16993a29f4ee0face7443
+    skills/agent-initialization/reference/hooks.md: 402f84bf960da808cc13176e6e4db8868dd64b9ffb8dd4eafb971f2ff32533de
+    skills/agent-optimization/SKILL.md: deb1c491865668cf98e30c3c5cefd29bf50fedce2071c9e55e75e483efa2a250
+    skills/agent-optimization/icon.svg: 10d54648e0631cf2247ac4cea2eb529cf4a8106876a23751d7d3eaea7e3e4615
+    skills/agent-porting/SKILL.md: 0a806ed02cb6c8ac0f524ce5392fdd0f7e418e4625516e9b8c01ec7e75d6d9d0
+    skills/agent-porting/icon.svg: 42a50d16d9060f3b9bbfdfdb6842fd2b4e9e9d01ac3d7c60449cbdd30b3e4086
+    skills/benchmark-design/SKILL.md: 28b00fa9153000045bce8b174dfd61af561096f494650ab2673c1d71340e5a46
+    skills/benchmark-design/icon.svg: 6e0cf94c8e416075ba5f28b7e45510f07488ef0c47988d8cfa696190b686aff9
+    skills/benchmark-design/reference/package.md: b4882be6841c1c766170717552e567def961fc53671d64887284b2c20dc122f4
+    skills/bento-slides/SKILL.md: 914f583943d5c13cb691a5698b5bc95d0c8e9b4513be6b0ef778420fbd75d0b1
+    skills/bento-slides/icon.svg: bba99929705dd2b7831b4fc90a12e65c9a6751bd45f8ea28e592eb5524df219d
+    skills/bento-slides/references/bento-agents.md: c20576295f1aee97485db6f1728976beb3767a2ae1ef64973f0c6ef097b93de6
+    skills/browser-automation/SKILL.md: 966107b3f32ba27847b7846bc1e3a8b6a48c6d4d4f3e16993ffe975ff1adff24
+    skills/browser-automation/icon.svg: 53e34c71cbbeaa667c067300e261fa5822d302c69609842395b4974c8d6b3118
+    skills/browser-automation/reference/amazon-orders.md: df141efb55ae571958f95dddf4eb2b02ce7adea14f14764460b4a6f1cf93ba37
+    skills/browser-automation/reference/page-recipes.md: 8f6624154d14c1ec064e5453affd8017dc7fcc71ce1b3a2be5e5d804af49db3a
+    skills/company-ceo/SKILL.md: 136d3202008151dfa6fd878096e728e64043088ca13b3dedd40f3a7fd632210d
+    skills/company-ceo/icon.svg: ba75d13fc8f53f1c9c1e63877aa6c592f1ac5562fbd8636c5e0ce07bd2e04bd3
+    skills/company-employee/SKILL.md: d13059bc4de4589adf31233fe840f5b8b01a3cbb9614e1e52b261e4ed4125aff
+    skills/company-employee/icon.svg: ba75d13fc8f53f1c9c1e63877aa6c592f1ac5562fbd8636c5e0ce07bd2e04bd3
+    skills/company-finance/SKILL.md: 157a51f8566f8910f1627eb6791230ce4ed39f1467dcd3fa79f0e0821f1ed543
+    skills/company-finance/icon.svg: ba75d13fc8f53f1c9c1e63877aa6c592f1ac5562fbd8636c5e0ce07bd2e04bd3
+    skills/company-hr/SKILL.md: b95dd5e9010e8315cb3621dc45598f9da2f4dfe9cdb236691315b60301e6a2a2
+    skills/company-hr/icon.svg: ba75d13fc8f53f1c9c1e63877aa6c592f1ac5562fbd8636c5e0ce07bd2e04bd3
+    skills/company-mirror/SKILL.md: 7e6755d4cd11b744769888a922b5aef1bc8baa100c1cbe7a34f10edbbebf7c67
+    skills/company-mirror/icon.svg: ba75d13fc8f53f1c9c1e63877aa6c592f1ac5562fbd8636c5e0ce07bd2e04bd3
+    skills/company-research/SKILL.md: 44d6d0fd7ef2f6895661140659c987fcff0f08ec42d9f2a2b0afef6b486ce24a
+    skills/company-research/icon.svg: ba75d13fc8f53f1c9c1e63877aa6c592f1ac5562fbd8636c5e0ce07bd2e04bd3
+    skills/company-setup/SKILL.md: 8e7f5e2a963760e12da95466b52150b2ff1fbf174667c1452113691c1c8b502a
+    skills/company-setup/icon.svg: ba75d13fc8f53f1c9c1e63877aa6c592f1ac5562fbd8636c5e0ce07bd2e04bd3
+    skills/computer-use/SKILL.md: 24fe3047040ef26fc8cbd136af6964346c1da71a016ffe08d5c45d6c2cc39d1e
+    skills/computer-use/icon.svg: 6779ca2bc14b25eec8c7ccf0566d72506f51a1b55f26fa2f4164e93f70171053
+    skills/computer-use/reference/platforms.md: 4e703fda389f07b1f03be57f2b845434d3ea1a55fabc3c9d1f46bd0ce6a080ed
+    skills/computer-use/reference/recipes.md: a4326fbf83d7c6d92297cb21fa1e3131e5bd2fc3a90c665e3ade3face9b58159
+    skills/data-analysis/SKILL.md: 82917566fa9d03ce09566a237fcb7963b206e7a4f8230f42a9b1aa0444c5e485
+    skills/data-analysis/icon.svg: 18c85da47bfc4b3ca80740269f844eb0c228d46a57f80b42e875362c8902e3c2
+    skills/deep-research/SKILL.md: 44608558bfe581a8993cf11b0013e892184025cdaa7c21c08cdd870fb8e9ea35
+    skills/deep-research/icon.svg: fe30c862362609d8995312d0af296333e35c4acad6c5242d2e42deaddf158d89
+    skills/llamafactory/SKILL.md: 002109ee7bcc34f4c2bbb46e25c92e4b18d38b2503889f7acd3501c9b1652ee7
+    skills/llamafactory/icon.svg: 62f90be7dd437dd308cfef61793ed9660541756d7fd963cf6050da2569b8eecb
+    skills/multimodal-tools/SKILL.md: b25cd90335824662c10ab41b1a9faa939e5f224a767bdb9a172c3ff9c0be72f6
+    skills/multimodal-tools/icon.svg: fe30c862362609d8995312d0af296333e35c4acad6c5242d2e42deaddf158d89
+    skills/ollama/SKILL.md: 1c739dffbaa215ef2ee97b856240b7a5ec00010cd280c2df7f411d92afb2adf6
+    skills/ollama/icon.svg: 62f90be7dd437dd308cfef61793ed9660541756d7fd963cf6050da2569b8eecb
+    skills/penguin-config/SKILL.md: 693f39dffe4306742c0ec2233ce68233c0953eae76f1965cfef6acce30da030d
+    skills/penguin-config/icon.svg: 63dc5d9eca55102b217a85295b10c862cd86f883afc16993a29f4ee0face7443
+    skills/penguin-orchestration/SKILL.md: 52a9d87ed2753b04bb87e73091c1e14ad8d100443d2f858bad9d116224cb4fcf
+    skills/penguin-orchestration/icon.svg: 63dc5d9eca55102b217a85295b10c862cd86f883afc16993a29f4ee0face7443
+    skills/penguin-plugin/SKILL.md: 4e77516fae91fd32fb26a43ab71084ce18b946ee7e0135fc9acc4c0d16c5d36c
+    skills/penguin-plugin/icon.svg: 63dc5d9eca55102b217a85295b10c862cd86f883afc16993a29f4ee0face7443
+    skills/penguin-plugin/reference/editors-and-chat.md: 91c88bbeb387026d282c4937394e8afd92bdd2d6cba780fa3e7dbcbabd214f98
+    skills/penguin-plugin/scripts/check.mjs: af976d8eb78080bdbf0dc9079c12e72fb60783c8f486e0aa5ad8cc00eae670d8
+    skills/penguin-sdk/SKILL.md: 51f3ba3a51c8001cb4ed53fc5b64fc354cdbcee5743b8b3829a808e25ac2bb5d
+    skills/penguin-sdk/icon.svg: 63dc5d9eca55102b217a85295b10c862cd86f883afc16993a29f4ee0face7443
+    skills/penguin-sdk/reference/agent-api.md: 2efcd1daa01891e0c596946b2a6184056734a8cd0bd771b03fa9ad7d4d29ead6
+    skills/plugin-porting/SKILL.md: 2b5d2f3f2f077d28a84bfdd9fce30d583bafdf45fd9f1b0d7273f3472fc9957d
+    skills/plugin-porting/icon.svg: 42a50d16d9060f3b9bbfdfdb6842fd2b4e9e9d01ac3d7c60449cbdd30b3e4086
+    skills/plugin-porting/reference/foreign-plugins.md: c150d515595c561e78d6cc82c60c73ff7618e071e2a844ff5eb14c827167cd5f
+    skills/plugin-porting/scripts/normalize-skills.mjs: 25ba04d6990fedb3b80765e3329d3af1086e8b7c88e29c370c04706baf565646
+    skills/plugin-porting/scripts/port-mcp.mjs: c51397ac32e70851a4b9788db80dbaf407b27e0d95d1d114647c5f0af5af2a65
+    skills/plugin-porting/scripts/write-module.mjs: f765cc32cf1aef509601c2c9eea0396b036f4ef4ce8b54c6e2a50627a9e1ecaf
+    skills/skill-porting/SKILL.md: f525525365a7fb7806d7543c817a5458d810758dcd1f2efc15b36b568e11563d
+    skills/skill-porting/icon.svg: 42a50d16d9060f3b9bbfdfdb6842fd2b4e9e9d01ac3d7c60449cbdd30b3e4086
+    skills/software-engineering/SKILL.md: cf8e136a6774152a21458caf5e78c7632e59b7c589ae479fe5a3c247a41ce18a
+    skills/software-engineering/icon.svg: 64f9affb873f96c672e45fe7082524aac9dab8d2215dcc68bccda08f223566ad
+    skills/storage/SKILL.md: 36291c09f12d5210af29d334eb2ab2b45f6b36c1f1ff289404b1659717651b58
+    skills/storage/icon.svg: 8306293e59e769d4788a7742fa0a1785b96c85c23a1a0b72f1c990fa1084e9dd
+    skills/task-manager/SKILL.md: 1e74038424c086a5b7fd7ff87de3d8ec3c209fc818eb39975aacd4e3a2ba679a
+    skills/task-manager/icon.svg: c560b887a3ce296430e21357b15942b7374134b7a265bcd8676cff171b7ab530
+    skills/trace-lookup/SKILL.md: 6ff94c6eff9621b06ee517d4186f2638fbda1687332d8096267dd49f1fa072d5
+    skills/trace-lookup/icon.svg: 0232ce51404016302f6bfb545dbb7e875d0108731e51e4764bdb624b6e439963
+    skills/unified-llm-api/SKILL.md: c10e1b9703428ac8bbef3798feaefcd3697e5c09d4493d7125762af8682acd7e
+    skills/unified-llm-api/icon.svg: 63dc5d9eca55102b217a85295b10c862cd86f883afc16993a29f4ee0face7443
+    skills/vllm/SKILL.md: 9ea90f7f218d68f8e2d8e312ac94f503f01a7f11de036a588a011479d357bbd4
+    skills/vllm/icon.svg: 62f90be7dd437dd308cfef61793ed9660541756d7fd963cf6050da2569b8eecb
+    skills/web-design/SKILL.md: db4604f4b710e36bb11528cb49c0b52b067e9f9d720b93888f836feb7a7e081c
+    skills/web-design/icon.svg: 64f9affb873f96c672e45fe7082524aac9dab8d2215dcc68bccda08f223566ad
+    skills/web-design/reference/chat-interface.md: d0b4110c0183eeb5a317def3741e428b6731a126e35b222c6effe6adaf88256d
+    skills/web-design/reference/craft.md: d05debb69a106221bc3776fb33ffa72eb3be6c5cad75b4577cb0bc5c96d1e689
+    skills/web-design/reference/penguin-house-style.md: 4d97826341cf5a63d2518d29d9aa0c99cc2e12ea1e21ba1fb538663fde7a2642
+    skills/web-design/reference/references.md: 9d4efa736a48178086c5cec1a379d179363df1a1b810beea9b4ea1c5c0b41e9c
+    system_config.yaml: 5ae4a9e735bcf5a81c97b7d0218901e66e2997d5ca09f21b7ee94e347451c15e
+    workbenches/benchmark/.plugin.json: 7f0484fff27cbaeac4f7216e41e2547ac7c01849aa78690882f6cb80cfc95c2c
+    workbenches/benchmark/index.ts: c009e78b057f548dbdcde7c33c4f6291569887f175a30bba21da91a4d7fae573
+    workbenches/benchmark/lib/api.ts: 37557f0ac88c87ed93a1bd3c3f23abf0a3dd3a61cf99e7448f25c34c2c722f69
+    workbenches/benchmark/lib/archive.ts: 6552aefe9c840e17de4d0afa93e85d7654078c3a63fb50efde79cff52ac3d6a5
+    workbenches/benchmark/lib/case-files.ts: 8d131ec1a109d037af9d70b28d79dd259def46d68d8a5c530a30cab047dcd007
+    workbenches/benchmark/lib/errors.ts: 4649eea79d9fafcd78a5a9f634648a443975797d4197ebc3301602dc3e1572c4
+    workbenches/benchmark/lib/format/atomic-write.ts: 56f95a24dbd727dea85a29d3020b121f48d4c3a8fcb9352d660de53e3081e37c
+    workbenches/benchmark/lib/format/dates.ts: 68f8025cfd6a578f0caa981e4099218309dd782e40e85f5174c3eea4626eba2d
+    workbenches/benchmark/lib/format/ids.ts: b5e05713225851cc6200e637ec15b1ddb3d66286a184f7508d9828ac9bd3c34b
+    workbenches/benchmark/lib/format/index.ts: 35c107f186644a5cdf63029b45772efb246425c16973e354262a7a66185895c1
+    workbenches/benchmark/lib/format/manifest.ts: 41aac11b543d5d1fbf787fc7bbdde80ec65cb21f5d6738ebb48fc4bafed3a367
+    workbenches/benchmark/lib/format/plain-file.ts: ea82d267f5cbc5cebe949514553969a51eb855c360482b5961dbfd401625e6ba
+    workbenches/benchmark/lib/format/scoreboard.ts: 7a7ba9c811d2d2fb4afa61a3f6d4bf7daffba7809d6dc8ff79fc0fc600e93fb3
+    workbenches/benchmark/lib/format/types.ts: 5bd6e456cd955cf41ba971b64de540b36aa2c957874ef686c740f332442fd5f4
+    workbenches/benchmark/lib/legacy-seeds.ts: 57f7ef64d6bd8c76b20d07bd2e05b3a51a66d6fa536dfda1bedabf64aa40fc20
+    workbenches/benchmark/lib/methods.ts: 84cf00013b6c2e920bacf4484fa82c784eae5eae832807dbbc797cbbd5674f09
+    workbenches/benchmark/lib/place.ts: 493b7f8750de57a33c347451efbcb5cae2e8e519bc6f73b99eb009c3d0ca5a5c
+    workbenches/benchmark/lib/prompt-request.ts: de861fb8c5e0b0e31f9421b175cb055a68a2846ea7c3310e108565ff436a6f60
+    workbenches/benchmark/lib/prompt-strings.ts: 06ca275df731c90e6f89e2fd3387b2407cb33ed33304b03989cce47c5d603ef3
+    workbenches/benchmark/lib/prompts.ts: 6e16f7cd8e8d205b05d03b4c076ecd16125a4fb3500da14724d841758c2109f3
+    workbenches/benchmark/lib/routes.ts: 97aecc97948579cc077015e19cfb5a19ec5b5c1ebe30e5cda8b93af5aa5ab31e
+    workbenches/benchmark/lib/seed-marker.ts: 78818afed6a8f666a978cb4cc729e1cf1a27567fdec0f8be740e2866ead769de
+    workbenches/benchmark/lib/seed-updates.ts: 4ae2b5189f7f33f8e71de2f5a8fb1666bc4a5c55bdb7f31b6d1961cb1401888e
+    workbenches/benchmark/lib/seeds-archive.ts: a480f36a0a8530e8269e91c1db7e11d46dc9ad5e64488ea08e8fb8410641150b
+    workbenches/benchmark/lib/seeds.ts: 61394c7e5d269bea1baaa4bbaa84ceae173ca68360e0412e48e3594257f57469
+    workbenches/benchmark/lib/source-folder.ts: 3c589e85f29f3677849155a5c0dd87386d1c27ec9607a96f1e5b15c28bdab5ca
+    workbenches/benchmark/lib/store.ts: dcde545acb5e10c73110df6f881ebac2580e5d85382eaff72e9269b4829442a1
+    workbenches/benchmark/lib/task-log.ts: b8a221489f2dea1e91645796bc072a4365b33e46e81d8bdc202247ae5c55fd77
+    workbenches/benchmark/lib/toml.ts: 4a4380861ec09de17fc6c4e9624aaa38b03b76828b433b2cb30458c01b8508f6
+    workbenches/benchmark/lib/validate.ts: 7c428ca48f85bfa63dbc4b57f961bb81458b1ff9a698452f557d78031a0b003a
+    workbenches/benchmark/lib/vendor/README.md: a5b96232063399419f2b726acfb94bced666ad023fce9e740bf863ac4fadb316
+    workbenches/benchmark/lib/vendor/smol-toml.js: 007d523ed01e32e8ea7d3ffed558b6966777a6157357dd6a5541c0abc03a7c61
+    workbenches/benchmark/lib/vendor/yaml.js: ec22881c67451885e9dda2c488e889da197d0703fc65c1b8e0e27ebf2a7ff368
+    workbenches/benchmark/lib/workbench.ts: 3e430819e1cf2c615fccdeb367f3a69471444a81f0502f18292e6a0c2167118b
+    workbenches/benchmark/lib/yaml.ts: 1afafecedf0b15a573c9a258748ea0bfbcec875fc15866baf166cc0006684cec
+    workbenches/benchmark/lib/zip-guards.ts: 3038f7190e77123c935c52769d0cf56f545f79ce748065f93776b21fad1c4706
+    workbenches/benchmark/lib/zip.ts: ae347ae8732e2277ae024b16e4d2ef36b429b36101160cb28290e241356bfb0b
+    workbenches/benchmark/package.json: 2034419b24cb5db82e8d08a0499c88bdad3535973749491facf2fe37a51e9573
+    workbenches/benchmark/seeds.json.gz.b64: e85c59e9932e3a9b1d9bf998e8c7a66c277c777d7f2155f44e842425fbb898ee
+    workbenches/benchmark/ui/assets/_penguin-ui-left-out-FmFgRqLi.js: 49751e83c2dabf8a8ead01b84ca4a250f0f305b4845f33a0cd4ffe880e409d63
+    workbenches/benchmark/ui/assets/_penguin-ui-no-language-B_c-KnzB.js: 43e6cbda147ef20bcfac975ea14fcb9555b106cadaec4bbe05f37601a1eb5dfb
+    workbenches/benchmark/ui/assets/index-B44jz4PQ.js: f71e895a9ad65fdbcfb0eb8d85560a51cfcb53183c0eab0ed1b66541844b0981
+    workbenches/benchmark/ui/assets/index-bS-qhx5S.css: 6a5121b5c3717a8e6cb81f217aa4e14bf7fe819db2effc32ce65b6cef3918501
+    workbenches/benchmark/ui/icon.svg: 25a0b587204a9716f1ecba8521e42fba319a4b1ec91f2e3cd32b6b4c95cc4868
+    workbenches/benchmark/ui/index.html: 481ed34cb405e97622e27d7dee22179abde1a935f400471633725affac3e2c0d
+    workbenches/images/.plugin.json: 76555545c29c5d1def01c9d550b4c34ada68623d410c879b22797d1511c73200
+    workbenches/images/index.ts: 5b8792086b9bd6aa3dc11128a5ba610edbaec7adbbf865712d9d94d476aab8a2
+    workbenches/images/package.json: 2e199f5aa2b4285f4c6e5a385c6a1febc338ed9e6977c5c17961b815f2689190
+    workbenches/images/ui/app.js: 467c32d249e93b6921360b2786986e9f50a70c26955f5202107887541ca29b25
+    workbenches/images/ui/icon.svg: 678918952ee0e5623d068e082a292537738da7c34f661b8123f5849117bc5dc6
+    workbenches/images/ui/index.html: 65452c8ff03305bba96620d82ad5e0e543ce630b79a851d8ef148fd8796ff1d1
+    workbenches/images/ui/strings.js: e220c280a199246b6f9ef40b3a9ad62543657d1946da3ea74a0839f61359de3f
+    workbenches/images/ui/style.css: ba1c916f9f5fd6eeab69e950fa505f8724920fc560d3f896952541cf4d7045e5
+    workbenches/slides/.plugin.json: 07190ba5a8e97ac1fda2f4dd31e73aa0a31a2d9489874a976fb8149f8a8152f6
+    workbenches/slides/index.ts: 328d3ebf2a781dd7de00d930d44828599c86c3d29145f2ad885c2eab08afe159
+    workbenches/slides/package.json: 4378be6afd4a3cddfe924abb865df2cc20bda1fbcce0790f5f5fb11d5ace8793
+    workbenches/slides/ui/app.js: 49a4ae4a3ce564f5e64bb3f5ad7a4801d597f42211449fc11d8010f5ea7b2d3b
+    workbenches/slides/ui/bridge.js: 1a255766473d2902539d85b2eec2412d4ba211ae3946f6acf0b602ea8a1a8600
+    workbenches/slides/ui/conversation-view.js: c3f9a992261433e254be544b967552ec42a710b82122b1ce1b1199858f71b2ac
+    workbenches/slides/ui/conversation.css: 0b7b4b49722878092c350c1cae1e3dfec0d3172dbfc0b8775561aee52419741d
+    workbenches/slides/ui/conversation.js: 7fd2709708502a1e5d4ac24c7742acb10033d3474b0131d2098429637945ed7c
+    workbenches/slides/ui/deck-files.css: 6311d0fb47e0d7fa646b084868681e7a78e8b402b9465f679032bf53b7d8bc16
+    workbenches/slides/ui/deck-files.js: d8e013c3fc809b21ea982bea782580623ea555186a6249177a3b420b0190170e
+    workbenches/slides/ui/file-menu.js: 303b1c0f58e30a029a7448120476de2148502d78f5ea137b65099441dd4c54ee
+    workbenches/slides/ui/icon.svg: 47c312015b612133f3667adbd2dfc3a87aeb252aa84b9c7c0a320463544a9510
+    workbenches/slides/ui/index.html: 535c2b2494b772a712cc8fb07bbf1ee7ad03dab350e94026019860dd2d574d2c
+    workbenches/slides/ui/model-choice.js: 950aa26a849c07130ef3b44a17c4a37c31d164fc3b4aad00596b27b5d56780e0
+    workbenches/slides/ui/model-control.tsx: b0dca610687f0c3285de9ed8dd603f93da7afed266a4b846e6f75e5ead75b7da
+    workbenches/slides/ui/powerpoint.js: dacf461eb4b97a0b6c35a224c92a0afe11f64de565212f821e87b7ea35ab6553
+    workbenches/slides/ui/sample.bento.json: 24d06a7f6629d1459eb7748cc3dd62d64568de81c13b3e9d7c2976d2696f8a69
+    workbenches/slides/ui/strings.js: 24b4c11768eeed64730263c6c4310385f8723de714162f353db2911c33641139
+    workbenches/slides/ui/style.css: e3a61d420e673f2384a77ea165656ac41a10e6d8eaa19a66a94f52da3fb8d199
+    workbenches/slides/ui/sync.js: 3386ff317c00eefd270e2092e38937e4d7454dbee670eeba00070467c0876e71
+    workbenches/slides/ui/template-picker.js: cf9f5fcc6d9148d911f22dcc7564486a7cbd88098bd335e4f5cb5c615a3e4ac0
+    workbenches/slides/ui/templates.js: 652bda7ed4faf60f1bc8c3da9aabb903dfe2ac032f68f48e548f78ff7e38dc4a
+    workbenches/slides/ui/vendor/LICENSE-bento.txt: 98f7c83ee9c15064fef0198e2ec3228fa57628e5812583fd8cc6c98a42d5ad02
+    workbenches/slides/ui/vendor/LICENSE-jszip.txt: 6adc57e6e6603ae60fddeac2298736b97344e8408c8ce00b46a166daf846844d
+    workbenches/slides/ui/vendor/LICENSE-pptxgen.txt: 7a2bfe96150786ed1908b8e63f98ebab88875c1e79e28faff6649e0f11f77e52
+    workbenches/slides/ui/vendor/bento-slides-1.2.13.runtime.txt: 12cbb62c3a6b70937396f9faa955708c955c0bab9ef2e6a2cabe965233bccede
+    workbenches/slides/ui/vendor/pptxgen-4.0.1.bundle.js: 4fb9eac5cfefb213e2d8743c2b7151025f31bfb3f834c73c12062916daa0f3f8
+  init_files:
+    system_config.yaml: 5ae4a9e735bcf5a81c97b7d0218901e66e2997d5ca09f21b7ee94e347451c15e
+    AGENTS.md: 8db4ac50a7b343607be1595cd7e625006a783c4bfd37d47516ccd6a15eb0df32
+    skills/ace-playbook/SKILL.md: 3f2c8da826f4ee251cd33cf11a23c9c94836fc3da76059a8acc948031062a4c1
+    skills/ace-playbook/rules.yaml: 26d1c40ebd685d7627e65fdb4e05faf57c791bb4e7499e17ea12e2b560f40286
+dimensions:
+  artifact: playbook of itemized rules
+  source: the Target's own training executions
+  feedback: Rubric score and correctness
+  updater: Reflector and Curator, merged deterministically
+  frequency: every curator_frequency samples
+  topology: sequential, one Target
+  selection: none, the final playbook is kept
+  mode: offline
+  scope: the ace-playbook Skill
+adaptations: []

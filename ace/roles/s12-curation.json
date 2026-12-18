@@ -1,0 +1,22 @@
+{
+ "reasoning": "The reflection identifies a domain-specific gap not fully covered by the existing general game-proof rule: exact forced-kill verification in Go must include the complete legal state space and compute winning states by fixed-point analysis, explicitly modeling seki and external group connections.",
+ "operations": [
+  {
+   "type": "ADD",
+   "section": "go_forced_kill_fixed_point",
+   "content": "For Go forced-kill questions, model the complete legal-move state graph, including passes, captures, suicide, seki resources, and externally connected wall groups; derive the attacker-forced-capture states as a least fixed point and verify every candidate first move against every legal defense."
+  }
+ ],
+ "_usage": {
+  "cached_tokens": 512,
+  "prompt_tokens": 1540,
+  "completion_tokens": 661,
+  "total_tokens": 2201,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 525
+  }
+ }
+}
