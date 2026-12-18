@@ -38,6 +38,12 @@ python3 tools/recompute_scores.py . --check <penguin-harness-benchmark>/experime
 
 This uses only the standard library and `trials/*.jsonl`, and compares the result with the RFC-0002 `summary.yaml` files.
 
+`duration_ms` follows the benchmark README: `agent_execution.finished_at` − `agent_execution.started_at` of each trial, in milliseconds (`agent_finished` − `agent_started` in `trials/*.jsonl`). To check the attempt and summary files:
+
+```bash
+python3 tools/recompute_duration.py . <penguin-harness-benchmark>/experiments/hle-diamond-reasoning-50 --check
+```
+
 ## Licenses
 
 - Scripts in `tools/`: Apache-2.0.
